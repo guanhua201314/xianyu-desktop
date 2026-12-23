@@ -19,3 +19,9 @@ data/
 tools/
 .runtime/
 dist-release/
+data/
+__pycache__/
+*.pyc
+release/
+build/
+dist/

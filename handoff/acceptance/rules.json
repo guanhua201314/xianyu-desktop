@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "dataset": "demo-v1",
+  "channel": "mock",
+  "group_id": "local-test",
+  "blocked_sellers": [
+    "S9"
+  ],
+  "rules": [
+    {
+      "id": "A",
+      "any": [
+        "gucci",
+        "古驰"
+      ],
+      "exclude": [
+        "求购",
+        "包装盒"
+      ],
+      "region": [
+        "山东",
+        "广东"
+      ],
+      "min_fen": 100000,
+      "max_fen": 160000
+    },
+    {
+      "id": "B",
+      "any": [
+        "托特包"
+      ],
+      "exclude": [
+        "求购",
+        "包装盒"
+      ],
+      "region": [
+        "山东",
+        "广东"
+      ],
+      "min_fen": 100000,
+      "max_fen": 160000
+    }
+  ]
+}

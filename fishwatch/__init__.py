@@ -1,0 +1,1 @@
+"""FishWatch desktop monitor."""

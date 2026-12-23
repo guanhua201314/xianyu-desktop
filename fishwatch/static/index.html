@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FishWatch · 实时监控</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside>
+    <div class="brand"><span class="brand-mark">F</span><div><b>FishWatch</b><small>新品监控桌面版</small></div></div>
+    <nav>
+      <button class="active" data-page="monitor">实时监控</button>
+      <button data-page="tasks">关键词任务</button>
+      <button data-page="ding">推送设置</button>
+      <button data-page="diagnostics">诊断与验收</button>
+    </nav>
+    <div class="mode"><span></span><div><b id="source-label">本地回放</b><small id="source-state">未连接真实货源</small></div></div>
+  </aside>
+  <main>
+    <header>
+      <div><h1 id="title">实时监控</h1><p id="subtitle">本地演示模式，不会向真实群发送消息</p></div>
+      <div class="actions"><button id="pause">暂停</button><button id="replay" class="primary">一键离线回放</button></div>
+    </header>
+    <section id="banner" class="banner"><b>测试模式</b><span>以下数据全部来自本地验收包；真实来源与钉钉状态均未验证。</span></section>
+    <section class="metrics">
+      <div><span>最近同步</span><b id="sync">未同步</b></div>
+      <div><span>有效输入</span><b id="events">0</b></div>
+      <div><span>模拟卡片</span><b id="cards">0</b></div>
+      <div><span>P95 本地耗时</span><b id="p95">N/A</b></div>
+    </section>
+    <section class="table-card">
+      <div class="table-head"><b>商品事件</b><input id="search" placeholder="搜索商品、卖家或追踪号"></div>
+      <div class="table-wrap"><table><thead><tr><th>商品</th><th>金额</th><th>匹配</th><th>判定</th><th>通知</th><th>耗时</th></tr></thead><tbody id="rows"></tbody></table></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
